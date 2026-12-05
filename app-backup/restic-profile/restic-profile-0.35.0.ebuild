@@ -18,7 +18,7 @@ DESCRIPTION="Configuration profiles manager for restic backup"
 HOMEPAGE="https://creativeprojects.github.io"
 SRC_URI="
 	https://github.com/creativeprojects/resticprofile/archive/refs/tags/v${PV}.tar.gz -> ${P}.tar.gz
-	https://fi.muni.cz/~xlacko1/deps/${P}.deps.tar.xz
+	https://fi.muni.cz/~xlacko1/deps/resticprofile-${PV}.deps.tar.xz -> ${P}.deps.tar.xz
 "
 
 LICENSE="GPL-3"
